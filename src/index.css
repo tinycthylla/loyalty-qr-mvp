@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #0a4021;
+  --brand-secondary: #365942;
+  --brand-accent: #f2d680;
+  --brand-canvas: #f8f9f7;
+  --brand-surface: #ffffff;
+  --brand-border: #e5e7eb;
+  --brand-text: #16241b;
+  --brand-text-muted: #526358;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--brand-canvas);
+    color: var(--brand-text);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom polish for html5-qrcode video preview */
+#qr-reader-container video {
+  border-radius: 0.875rem;
+  object-fit: cover;
+  width: 100% !important;
+}
+
+#qr-reader-container img[alt='Info icon'] {
+  display: none;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(54, 89, 66, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(54, 89, 66, 0.38);
+}
